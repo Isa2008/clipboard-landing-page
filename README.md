@@ -14,3 +14,4 @@ Also for tablet devices.
 ![Alt Text](demo-clipboard-landing-page.png)
 
 This landing page is based on a challenge by Frontend Mentor https://www.frontendmentor.io/
+
